@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        #post-container{
+            max-width: 1160px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-column:repeat(3,1fr);
+            grid-gap:20px;
+
+        }
+        #post-card{
+            border:1px;
+            
+        }
+    </style>
+</head>
+<body>
+    <button onclick="loadData()" alt="">loadData</button>
+    <button onclick="loadPost()">load posts</button>
+</body>
+<!-- <ol id="post-container">
+
+</ol> -->
+
+
+<div id="post-container">
+    <div class="post-card">
+  <h2> This is a Sample Title </h2>
+  <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, minus saepe aliquam illum quod voluptate quibusdam laborum error temporibus vitae quidem harum, consequatur adipisci esse commodi quam id! Aperiam ullam sequi ad hic nihil tempore doloremque, non, veniam sint iste molestiae distinctio eius. Quam autem maiores quos molestiae inventore, necessitatibus aliquid blanditiis consequuntur excepturi eius minus ratione, ea dolorem eligendi illo impedit maxime soluta! Eaque, earum! Nihil accusamus suscipit enim quis saepe aperiam unde sequi nulla veritatis. Vero, debitis necessitatibus vitae sunt minus, esse reiciendis dicta recusandae, possimus fugit quidem quis. Tenetur distinctio modi quae, excepturi quisquam repellat cumque culpa.</p>
+    </div>
+</div>
+<script src="./scripts.js"></script>
+<script src="./posts.js"></script>
+</html>

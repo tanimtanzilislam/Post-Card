@@ -1,0 +1,10 @@
+console.log("Explore API")
+
+
+const person={
+    name:"tanim",
+    food:'Pizza',
+    dish:"halim",
+    friends:["Tsc","qwded","wewc","wwecwc"],
+    isRich:false
+}

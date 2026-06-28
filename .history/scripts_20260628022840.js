@@ -1,0 +1,17 @@
+console.log("Explore API")
+
+
+const person={
+    name:"tanim",
+    food:'Pizza',
+    dish:"halim",
+    friends:["Tsc","qwded","wewc","wwecwc"],
+    isRich:false,
+    money:34000,
+
+}
+
+console.log(person)
+
+const personJson= JSON.stringify(person)
+console.log()

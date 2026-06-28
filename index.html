@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        #post-container{
+            max-width: 1160px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-column:repeat(3,1fr);
+            grid-gap:20px;
+            row-gap:30px;
+
+        }
+        .post-card{
+            border:1px solid #ddd;
+            padding:10px;
+            border-radius:10px;
+            box-shadow:1px 1px 1px gray;
+
+
+
+        }
+        .post-card p{
+            text-align:justify;
+
+        }
+    </style>
+</head>
+<body>
+    <button onclick="loadData()" alt="">loadData</button>
+    <button onclick="loadPost()">load posts</button>
+</body>
+<!-- <ol id="post-container">
+
+</ol> -->
+
+
+<div id="post-container">
+    
+</div>
+<script src="./scripts.js"></script>
+<script src="./posts.js"></script>
+</html>

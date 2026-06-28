@@ -1,0 +1,7 @@
+console.log("Explore API")
+
+
+const person={
+    name:"tanim",
+    
+}
